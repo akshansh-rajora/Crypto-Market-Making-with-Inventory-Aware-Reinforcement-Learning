@@ -1,0 +1,13 @@
+numpy>=1.24.0
+pandas>=2.0.0
+tardis-dev>=0.8.0
+plotly>=5.14.0
+scipy>=1.10.0
+scikit-learn>=1.3.0
+stable-baselines3>=2.3.0
+gymnasium>=0.29.0
+shimmy>=0.4.0
+torch>=2.0.0
+# Phase 3 dependencies (optional - install separately if needed)
+# hmmlearn>=0.3.0  # Requires C++ build tools on Windows
+# arch>=6.3.0

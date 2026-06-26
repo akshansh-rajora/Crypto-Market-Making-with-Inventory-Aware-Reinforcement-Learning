@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/
+models/
+tensorboard/
+backtest_results.html
+*.zip
